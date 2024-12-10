@@ -117,3 +117,25 @@ El objetivo siempre ha sido reducir los DOF a 0, lo que indica que el croquis es
 
 ## Creación de sólidos más complejos
 Por último, hemos practicado cómo combinar estas herramientas para crear diseños más elaborados. Encadenando extrusiones, revoluciones y vaciados, he conseguido formar piezas completas con varios pasos. Esto me permitió trabajar de manera más eficiente y planificar mejor el diseño desde el inicio.
+
+
+# Día 13: PCBs
+
+Hoy hemos aprendido a usar el polímetro para medir continuidad, una herramienta esencial para verificar si dos puntos están conectados eléctricamente. Para facilitar las mediciones, hemos usado pinzas cocodrilo en las sondas, lo que nos permite trabajar sin necesidad de sujetar los cables con las manos.
+
+## Circuito para encender un LED
+Diseñamos un circuito básico con los siguientes componentes:
+
+- Conector: Para conectar el circuito a una placa base como Arduino o FPGA.
+- LED: El componente principal, que emite luz.
+- Resistencia de polarización: Limita la corriente para proteger el LED. Calculamos su valor usando la ley de Ohm, obteniendo un valor típico de 220Ω.
+
+##Montaje en protoboard
+Montamos el circuito en una protoboard, ideal para prototipos rápidos sin necesidad de soldadura. Utilizamos:
+
+- Cables puente: Para conectar componentes en la protoboard.
+- Cables Dupont: Para unir la protoboard con la placa base.
+
+Finalmente, ampliamos el diseño para incluir dos LEDs, practicando cómo conectar componentes en paralelo y usar conectores hembra y macho para una conexión rápida.
+
+![image](https://github.com/user-attachments/assets/6df054f5-f2ff-45b0-93ef-9cbcad3664ee)
