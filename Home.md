@@ -171,3 +171,5 @@ Cableado del circuito
 Una vez terminado el esquema, el siguiente paso será:
 - Asignar footprints a los componentes, indicando su representación física en la placa.
 - Exportar el diseño para comenzar a trabajar en el layout del PCB.
+
+![image](https://github.com/user-attachments/assets/89a6015e-4ba5-4ab8-9f86-d9353e4adf15)
