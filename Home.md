@@ -99,3 +99,21 @@ Primero, hemos trabajado con extrusiones. He podido experimentar con:
 Después, hemos aprendido a usar la herramienta de revolución, que consiste en rotar un croquis alrededor de un eje para obtener sólidos simétricos. Es ideal para piezas circulares como cilindros o conos.
 
 También he explorado cómo hacer vaciados, eliminando material de un sólido previamente creado. Este método fue útil para crear cavidades y formas internas directamente desde un croquis.
+
+## Creación de croquis
+En cuanto a los croquis, he aprendido que hay varias formas de crearlos en FreeCAD:
+
+- Importar diseños: Utilicé archivos SVG hechos en Inkscape y los importé para trabajar sobre ellos.
+- Usar formas predefinidas: FreeCAD ofrece figuras básicas como círculos, hexágonos y elipses que se pueden modificar.
+- Dibujar desde cero: Creé mis propias figuras utilizando herramientas como multilíneas, ajustando dimensiones y relaciones entre los elementos.
+
+## Restricciones y definición de croquis
+Un aspecto clave ha sido entender las restricciones. Estas sirven para definir el croquis con precisión y evitar que las figuras tengan grados de libertad (DOF). Por ejemplo:
+
+He aplicado restricciones geométricas como coincidencia, verticalidad y horizontalidad.
+También he usado restricciones dimensionales, definiendo medidas exactas para longitudes y ángulos.
+Finalmente, aprendí a aprovechar las restricciones de simetría y proporción para simplificar los diseños.
+El objetivo siempre ha sido reducir los DOF a 0, lo que indica que el croquis está completamente definido y listo para extruirse.
+
+## Creación de sólidos más complejos
+Por último, hemos practicado cómo combinar estas herramientas para crear diseños más elaborados. Encadenando extrusiones, revoluciones y vaciados, he conseguido formar piezas completas con varios pasos. Esto me permitió trabajar de manera más eficiente y planificar mejor el diseño desde el inicio.
