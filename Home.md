@@ -182,7 +182,35 @@ Las FPGAs (Field-Programmable Gate Arrays) son dispositivos electrónicos que pe
 ### Icestudio
 Icestudio es una herramienta gráfica de diseño digital que permite crear, sintetizar y cargar circuitos en FPGAs de forma sencilla e intuitiva. Diseñada para funcionar con placas como la Alhambra II, Icestudio utiliza bloques visuales para construir circuitos, facilitando la experiencia incluso para principiantes. Además de la interfaz gráfica, incluye una herramienta backend para realizar la síntesis del diseño. Icestudio es modular y ampliable, permitiendo instalar colecciones de bloques adicionales que incluyen puertas lógicas, registros y otros elementos esenciales para el diseño digital.
 
+## Día 19: Robots
 
+### ¿Qué es un robot y cómo funciona?
+Un robot es una entidad física que opera en un entorno determinado. A través de sensores, recibe estímulos del entorno, como la detección de objetos o colisiones. Luego, esta información se procesa en su procesador, que genera señales para activar los actuadores, responsables de realizar las acciones que modifican el entorno. Por ejemplo, un robot puede moverse, manipular objetos o realizar tareas específicas.
+
+El procesador puede ser cualquier sistema que interprete los datos de los sensores y controle los actuadores: desde un circuito simple hasta un microprocesador con software. Este esquema básico convierte a los robots en sistemas altamente adaptables y funcionales.
+
+#### Clasificación de los Robots
+##### Robots Manipuladores
+Estos robots se especializan en interactuar directamente con objetos, ya sea para trasladarlos o modificarlos. El mejor ejemplo es el brazo robótico, que consta de:
+
+- Eslabones: Partes rígidas que se conectan para formar el brazo.
+- Articulaciones: Permiten movimiento entre los eslabones.
+- Efector final: La "herramienta" del robot, que puede ser una pinza, pincel, taladro, entre otros.
+- Un aspecto clave es el espacio de trabajo, que define el volumen donde el efector puede operar. Este volumen depende de la configuración y grados de 
+  libertad (GDL) del robot.
+
+Las configuraciones más comunes son:
+
+- Robot Angular: Tiene tres articulaciones de rotación, típicas en robots industriales.
+- Robot SCARA: Mezcla articulaciones rotacionales y lineales; ideal para tareas rápidas de ensamblaje.
+- Robot Cartesiano: Posee articulaciones lineales y es común en impresoras 3D.
+
+##### Robots Móviles
+Los robots con capacidad de locomoción pueden desplazarse dentro de su entorno. Esto se logra mediante diferentes efectores, como ruedas, orugas o patas, dependiendo del terreno. Su diseño se centra en la robótica móvil, que estudia cómo los robots pueden moverse de manera autónoma en entornos desconocidos.
+
+- Con ruedas: Son los más eficientes en terrenos planos.
+- Con orugas: Ideales para terrenos irregulares o difíciles.
+- Con patas: Ofrecen mayor versatilidad y son bioinspirados en animales.
 
 
 
