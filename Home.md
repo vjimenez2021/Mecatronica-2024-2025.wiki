@@ -173,3 +173,17 @@ Una vez terminado el esquema, el siguiente paso será:
 - Exportar el diseño para comenzar a trabajar en el layout del PCB.
 
 ![image](https://github.com/user-attachments/assets/89a6015e-4ba5-4ab8-9f86-d9353e4adf15)
+
+## Día 15: Introducción a FPGAs y Icestudio
+
+### FPGAs
+Las FPGAs (Field-Programmable Gate Arrays) son dispositivos electrónicos que permiten diseñar y configurar circuitos digitales de forma programable. A diferencia de los microcontroladores, que ejecutan instrucciones en un procesador, las FPGAs permiten crear hardware personalizado directamente, adaptándolo a las necesidades específicas de un proyecto. La Alhambra II, una FPGA basada en el chip ICE40HX4K, es una placa compacta y compatible con Arduino que permite realizar proyectos de electrónica digital utilizando herramientas libres, con características como pines de entrada/salida protegidos, LEDs integrados y capacidad para conectar periféricos adicionales.
+
+### Icestudio
+Icestudio es una herramienta gráfica de diseño digital que permite crear, sintetizar y cargar circuitos en FPGAs de forma sencilla e intuitiva. Diseñada para funcionar con placas como la Alhambra II, Icestudio utiliza bloques visuales para construir circuitos, facilitando la experiencia incluso para principiantes. Además de la interfaz gráfica, incluye una herramienta backend para realizar la síntesis del diseño. Icestudio es modular y ampliable, permitiendo instalar colecciones de bloques adicionales que incluyen puertas lógicas, registros y otros elementos esenciales para el diseño digital.
+
+
+
+
+
+
