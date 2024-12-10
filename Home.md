@@ -62,3 +62,25 @@ Por ejemplo, hemos podido hacer diferentes sustracciones y sumas para crear nuev
 Hoy hemos aprendido diferentes técnicas de ensamblaje con FreeCad
 
 ![imagen](https://github.com/user-attachments/assets/640dc7bb-6d05-458f-a9b1-fe4ddc31a514)
+
+Además, gracias al proyecto final que hemos empezado a hacer y que ya llevamos un tiempo, he aprendido a hacer diferentes piezas y modelos con FreeCAD como:
+
+## Caja para ESP32:
+
+![image](https://github.com/user-attachments/assets/033a8048-9756-45ba-a947-d4aa96d752d4)
+
+## Otra caja para la ESP32:
+
+![image](https://github.com/user-attachments/assets/44f676a0-967f-48da-8049-b61ede741cf7)
+
+En esta versión, en vez de cerrar la caja, he creado una pestaña que se introduce en la caja donde se guarda la ESP32 y así, hace tope y no sale.
+
+## Otras formas:
+
+![image](https://github.com/user-attachments/assets/54a5a84c-a658-4b81-aa8b-b87991ceb3f1)
+
+![image](https://github.com/user-attachments/assets/09f10572-0501-4936-b6c8-db718b40cfa2)
+
+![image](https://github.com/user-attachments/assets/60a8cd95-a3a9-415f-ab0c-ec6a75ef1b5f)
+
+
