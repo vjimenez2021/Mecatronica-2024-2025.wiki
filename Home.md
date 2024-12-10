@@ -85,3 +85,17 @@ En esta versión, en vez de cerrar la caja, he creado una pestaña que se introd
 
 
 Utilizamos técnicas de redondeado, sustracción y unión para crear todas estas formas.
+
+# Día 6
+
+Hoy hemos aprendido cómo empezar a trabajar con croquis 2D en FreeCAD y a transformarlos en sólidos tridimensionales mediante diferentes operaciones. Esto es lo que he aprendido:
+
+Primero, hemos trabajado con extrusiones. He podido experimentar con:
+
+- Extrusión normal: Aquí estiré un croquis de forma perpendicular al plano, logrando sólidos como prismas rectos.
+- Extrusión oblicua: Probé a cambiar la dirección de la extrusión para obtener formas más personalizadas.
+- Extrusión por trayectoria: Esta técnica me permitió seguir un recorrido definido, creando formas más complejas.
+
+Después, hemos aprendido a usar la herramienta de revolución, que consiste en rotar un croquis alrededor de un eje para obtener sólidos simétricos. Es ideal para piezas circulares como cilindros o conos.
+
+También he explorado cómo hacer vaciados, eliminando material de un sólido previamente creado. Este método fue útil para crear cavidades y formas internas directamente desde un croquis.
