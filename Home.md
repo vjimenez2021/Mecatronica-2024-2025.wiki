@@ -139,3 +139,35 @@ Montamos el circuito en una protoboard, ideal para prototipos rápidos sin neces
 Finalmente, ampliamos el diseño para incluir dos LEDs, practicando cómo conectar componentes en paralelo y usar conectores hembra y macho para una conexión rápida.
 
 ![image](https://github.com/user-attachments/assets/6df054f5-f2ff-45b0-93ef-9cbcad3664ee)
+
+# Día 14: Kicad
+
+Hoy hemos empezado a diseñar un PCB muy sencillo, llamado MECA-LEDS, que incluye dos LEDs y un conector. Para ello, hemos utilizado Kicad. Este es el proceso que hemos seguido:
+
+## Creación del proyecto
+
+### Dibujando el esquema
+
+Configuración inicial:
+- Configuramos el tamaño de la hoja y añadimos información básica, como título y fecha.
+
+Añadiendo componentes:
+- LEDs (D1 y D2): Insertamos dos LEDs desde la librería de símbolos y los colocamos en la hoja.
+- Conector (J1): Añadimos un conector macho de 3 pines, que servirá para conectar la placa.
+- GND: Agregamos los símbolos de tierra necesarios para completar el circuito.
+
+Editando y organizando:
+- Rotamos y alineamos los componentes para que el diseño sea más claro.
+- Ocultamos nombres innecesarios, como "LED", y ajustamos las referencias (D1, D2, J1).
+- Duplicamos los símbolos de GND según el esquema.
+
+Cableado del circuito
+- Usamos la herramienta Wire para conectar los pines de los componentes siguiendo el esquema:
+- Conectamos el pin 1 del conector con el LED D1.
+- Repetimos el proceso para el resto de las conexiones.
+- Creamos un circuito limpio y funcional uniendo todos los componentes correctamente.
+- Preparándonos para el PCB
+
+Una vez terminado el esquema, el siguiente paso será:
+- Asignar footprints a los componentes, indicando su representación física en la placa.
+- Exportar el diseño para comenzar a trabajar en el layout del PCB.
