@@ -84,3 +84,4 @@ En esta versión, en vez de cerrar la caja, he creado una pestaña que se introd
 ![image](https://github.com/user-attachments/assets/60a8cd95-a3a9-415f-ab0c-ec6a75ef1b5f)
 
 
+Utilizamos técnicas de redondeado, sustracción y unión para crear todas estas formas.
