@@ -130,7 +130,7 @@ Diseñamos un circuito básico con los siguientes componentes:
 - LED: El componente principal, que emite luz.
 - Resistencia de polarización: Limita la corriente para proteger el LED. Calculamos su valor usando la ley de Ohm, obteniendo un valor típico de 220Ω.
 
-##Montaje en protoboard
+## Montaje en protoboard
 Montamos el circuito en una protoboard, ideal para prototipos rápidos sin necesidad de soldadura. Utilizamos:
 
 - Cables puente: Para conectar componentes en la protoboard.
