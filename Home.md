@@ -2,7 +2,7 @@ Welcome to the Mecatronica-2024-2025 wiki!
 
 # Mecatronica-2024-2025
 
-## Día 1
+### Día 1
 Hoy hemos aprendido a hacer cuadernos de bitácora y a usar GitHub con VSCode.
 Para ello, hemos dado permisos a VSCode de usar nuestra cuenta de GitHub y hemos podido subir cosas desde VSCode a nuestro nuevo repositorio de prueba de GitHub.
 
@@ -13,7 +13,7 @@ Para ello, hemos dado permisos a VSCode de usar nuestra cuenta de GitHub y hemos
 ![image](https://github.com/user-attachments/assets/684302a7-40b4-4539-9e68-9cd057900aa1)
 
 
-## Día 2
+### Día 2
 
 Hemos aprendido a usar Inkscape haciendo diferentes retos que se nos han propuesto en clase, manejando atajos y formas para hacer dibujos más trabajados.
 Personalmente, he estado probando diferentes formas, objetos y propiedades de Inkscape y he creado el siguiente robot:
@@ -29,13 +29,13 @@ Y por ultimo he utilizado las diferentes funciones que nos ofrecen los nodos par
 #### Robot Mecatrónica URJC 2
 
 
-## Dias 2, 3 y 4
+### Dias 2, 3 y 4
 
 Durante la sesion 2 hemos seguido con el tutorial de InkScape donde hemos aprendido a usar tećnicas para dibujar mejor.
 Como por ejemplo técnicas de calcado para calcar dibujos dificiles sin saber apenas dibujar.
 Esta técnica está muy bien para casos como el mío ya que no se me da bien dibujar pero así salen dibujos buenos y bonitos.
 
-### FreeCad
+#### FreeCad
 También hemos aprendido a usar un programa de modelado 3D llamado Freecad en el que de momento, hemos empezado abriendo algunos modelos ya creados como los siguiente:
 
 ![imagen](https://github.com/user-attachments/assets/5b17895a-bf48-42d3-b198-5a33647f36dc)
@@ -57,7 +57,7 @@ Por ejemplo, hemos podido hacer diferentes sustracciones y sumas para crear nuev
 ![imagen](https://github.com/user-attachments/assets/e98df25e-53f4-4c64-94bc-3b939457266d)
 
 
-# Dia 5
+## Dia 5
 
 Hoy hemos aprendido diferentes técnicas de ensamblaje con FreeCad
 
@@ -65,17 +65,17 @@ Hoy hemos aprendido diferentes técnicas de ensamblaje con FreeCad
 
 Además, gracias al proyecto final que hemos empezado a hacer y que ya llevamos un tiempo, he aprendido a hacer diferentes piezas y modelos con FreeCAD como:
 
-## Caja para ESP32:
+### Caja para ESP32:
 
 ![image](https://github.com/user-attachments/assets/033a8048-9756-45ba-a947-d4aa96d752d4)
 
-## Otra caja para la ESP32:
+### Otra caja para la ESP32:
 
 ![image](https://github.com/user-attachments/assets/44f676a0-967f-48da-8049-b61ede741cf7)
 
 En esta versión, en vez de cerrar la caja, he creado una pestaña que se introduce en la caja donde se guarda la ESP32 y así, hace tope y no sale.
 
-## Otras formas:
+### Otras formas:
 
 ![image](https://github.com/user-attachments/assets/54a5a84c-a658-4b81-aa8b-b87991ceb3f1)
 
@@ -86,7 +86,7 @@ En esta versión, en vez de cerrar la caja, he creado una pestaña que se introd
 
 Utilizamos técnicas de redondeado, sustracción y unión para crear todas estas formas.
 
-# Día 6
+## Día 6
 
 Hoy hemos aprendido cómo empezar a trabajar con croquis 2D en FreeCAD y a transformarlos en sólidos tridimensionales mediante diferentes operaciones. Esto es lo que he aprendido:
 
@@ -100,14 +100,14 @@ Después, hemos aprendido a usar la herramienta de revolución, que consiste en 
 
 También he explorado cómo hacer vaciados, eliminando material de un sólido previamente creado. Este método fue útil para crear cavidades y formas internas directamente desde un croquis.
 
-## Creación de croquis
+### Creación de croquis
 En cuanto a los croquis, he aprendido que hay varias formas de crearlos en FreeCAD:
 
 - Importar diseños: Utilicé archivos SVG hechos en Inkscape y los importé para trabajar sobre ellos.
 - Usar formas predefinidas: FreeCAD ofrece figuras básicas como círculos, hexágonos y elipses que se pueden modificar.
 - Dibujar desde cero: Creé mis propias figuras utilizando herramientas como multilíneas, ajustando dimensiones y relaciones entre los elementos.
 
-## Restricciones y definición de croquis
+### Restricciones y definición de croquis
 Un aspecto clave ha sido entender las restricciones. Estas sirven para definir el croquis con precisión y evitar que las figuras tengan grados de libertad (DOF). Por ejemplo:
 
 He aplicado restricciones geométricas como coincidencia, verticalidad y horizontalidad.
@@ -115,22 +115,22 @@ También he usado restricciones dimensionales, definiendo medidas exactas para l
 Finalmente, aprendí a aprovechar las restricciones de simetría y proporción para simplificar los diseños.
 El objetivo siempre ha sido reducir los DOF a 0, lo que indica que el croquis está completamente definido y listo para extruirse.
 
-## Creación de sólidos más complejos
+### Creación de sólidos más complejos
 Por último, hemos practicado cómo combinar estas herramientas para crear diseños más elaborados. Encadenando extrusiones, revoluciones y vaciados, he conseguido formar piezas completas con varios pasos. Esto me permitió trabajar de manera más eficiente y planificar mejor el diseño desde el inicio.
 
 
-# Día 13: PCBs
+## Día 13: PCBs
 
 Hoy hemos aprendido a usar el polímetro para medir continuidad, una herramienta esencial para verificar si dos puntos están conectados eléctricamente. Para facilitar las mediciones, hemos usado pinzas cocodrilo en las sondas, lo que nos permite trabajar sin necesidad de sujetar los cables con las manos.
 
-## Circuito para encender un LED
+### Circuito para encender un LED
 Diseñamos un circuito básico con los siguientes componentes:
 
 - Conector: Para conectar el circuito a una placa base como Arduino o FPGA.
 - LED: El componente principal, que emite luz.
 - Resistencia de polarización: Limita la corriente para proteger el LED. Calculamos su valor usando la ley de Ohm, obteniendo un valor típico de 220Ω.
 
-## Montaje en protoboard
+### Montaje en protoboard
 Montamos el circuito en una protoboard, ideal para prototipos rápidos sin necesidad de soldadura. Utilizamos:
 
 - Cables puente: Para conectar componentes en la protoboard.
@@ -140,13 +140,13 @@ Finalmente, ampliamos el diseño para incluir dos LEDs, practicando cómo conect
 
 ![image](https://github.com/user-attachments/assets/6df054f5-f2ff-45b0-93ef-9cbcad3664ee)
 
-# Día 14: Kicad
+## Día 14: Kicad
 
 Hoy hemos empezado a diseñar un PCB muy sencillo, llamado MECA-LEDS, que incluye dos LEDs y un conector. Para ello, hemos utilizado Kicad. Este es el proceso que hemos seguido:
 
-## Creación del proyecto
+### Creación del proyecto
 
-### Dibujando el esquema
+#### Dibujando el esquema
 
 Configuración inicial:
 - Configuramos el tamaño de la hoja y añadimos información básica, como título y fecha.
