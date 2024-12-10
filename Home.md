@@ -212,6 +212,22 @@ Los robots con capacidad de locomoción pueden desplazarse dentro de su entorno.
 - Con orugas: Ideales para terrenos irregulares o difíciles.
 - Con patas: Ofrecen mayor versatilidad y son bioinspirados en animales.
 
+## Día 20:
+
+### Tipos de articulaciones y sus implementaciones
+- Articulaciones de Rotación: Permiten un movimiento angular entre los eslabones y son muy comunes en brazos robóticos. Se implementan con ejes que conectan los eslabones, usando componentes como tornillos, varillas roscadas o tetones. Para evitar que los ejes se desplacen, se emplean topes, como bridas, tuercas autoblocantes o pasadores.
+
+- Articulaciones Activas: Estas se implementan con motores que generan movimiento. Los servos son ideales para robots educativos, ya que permiten controlar con precisión el ángulo de salida. Los servos incluyen una corona para conectar piezas directamente, lo que facilita su integración en diseños robóticos.
+
+### Reduciendo fricción y mejorando rendimiento
+Para optimizar las articulaciones, es crucial minimizar la fricción en los puntos de contacto. Esto se logra utilizando:
+
+- Materiales de baja fricción como latón o plástico.
+- Casquillos y rodamientos para movimientos más suaves.
+- Diseño con tolerancias adecuadas para evitar bloqueos o desgaste excesivo.
+
+Esto sobre articulaciones y estructuras mecánicas nos ayudará a diseñar y construir robots funcionales y eficientes. Cada componente, desde un simple tornillo hasta un servo avanzado, juega un papel clave en el rendimiento del robot.
+
 
 
 
