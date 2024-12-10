@@ -212,7 +212,7 @@ Los robots con capacidad de locomoción pueden desplazarse dentro de su entorno.
 - Con orugas: Ideales para terrenos irregulares o difíciles.
 - Con patas: Ofrecen mayor versatilidad y son bioinspirados en animales.
 
-## Día 20:
+## Día 20: Estructuras Mecánicas
 
 ### Tipos de articulaciones y sus implementaciones
 - Articulaciones de Rotación: Permiten un movimiento angular entre los eslabones y son muy comunes en brazos robóticos. Se implementan con ejes que conectan los eslabones, usando componentes como tornillos, varillas roscadas o tetones. Para evitar que los ejes se desplacen, se emplean topes, como bridas, tuercas autoblocantes o pasadores.
