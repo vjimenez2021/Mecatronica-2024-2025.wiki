@@ -160,6 +160,8 @@ He entendido cómo crear planos técnicos de calidad a partir de modelos 3D.
 #### Carcasa Cámara
 ![Camera_Final_Protector_acotado-Página](https://github.com/user-attachments/assets/5038c250-eda0-47b6-913c-571af2132791)
 
+#### Coche
+![coche_acotado-Página](https://github.com/user-attachments/assets/c22e1784-9f24-41b5-944f-be9b77d0e283)
 
 ## Día 13: PCBs
 
