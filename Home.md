@@ -149,6 +149,18 @@ Añadimos información relevante como escalas, títulos y referencias para que e
 
 He entendido cómo crear planos técnicos de calidad a partir de modelos 3D.
 
+### Ejemplos usados en el Proyecto Final:
+
+#### Aleron
+![Aleron_Propio-Página](https://github.com/user-attachments/assets/0c41ee1e-2f28-4c7c-afb4-600314e6ad64)
+
+#### Parachoques
+![Vistas_Parachoques-Página](https://github.com/user-attachments/assets/bf0d55ff-fde7-499a-b0c8-c2d50604500a)
+
+#### Carcasa Cámara
+![Camera_Final_Protector_acotado-Página](https://github.com/user-attachments/assets/5038c250-eda0-47b6-913c-571af2132791)
+
+
 ## Día 13: PCBs
 
 Hoy hemos aprendido a usar el polímetro para medir continuidad, una herramienta esencial para verificar si dos puntos están conectados eléctricamente. Para facilitar las mediciones, hemos usado pinzas cocodrilo en las sondas, lo que nos permite trabajar sin necesidad de sujetar los cables con las manos.
