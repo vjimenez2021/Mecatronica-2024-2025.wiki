@@ -163,6 +163,28 @@ He entendido cómo crear planos técnicos de calidad a partir de modelos 3D.
 #### Coche
 ![coche_acotado-Página](https://github.com/user-attachments/assets/c22e1784-9f24-41b5-944f-be9b77d0e283)
 
+
+## Día 9: Diseño 3D - Ensamblajes en FreeCAD
+
+Hoy he aprendido a crear ensamblajes sencillos en FreeCAD, una habilidad esencial para construir modelos complejos a partir de piezas individuales.
+
+### Introducción a los ensamblajes:
+FreeCAD, incluye un banco de trabajo específico para ensamblajes, permitiendo construir y visualizar diseños completos.
+
+### Exploración de un ejemplo práctico:
+Hemos trabajado con un modelo de una pala de excavadora disponible en FreeCAD, lo que me ha permitido entender cómo se estructuran y manipulan los ensamblajes.
+
+### Assembly:
+He aprendido a mover y rotar componentes dentro del ensamblaje, comprendiendo la importancia de las restricciones y relaciones entre piezas para lograr movimientos coherentes.
+
+#### Ejemplo de la Grúa
+![imagen](https://github.com/user-attachments/assets/77d6ed51-a865-4189-bcdf-5afb17909f9f)
+
+![imagen](https://github.com/user-attachments/assets/cc4cb2ad-9267-413d-a843-fd75488f0ee6)
+
+
+He adquirido una comprensión sólida de cómo crear y manipular ensamblajes en FreeCAD, sentando las bases para desarrollar modelos más complejos y funcionales en el futuro.
+
 ## Día 13: PCBs
 
 Hoy hemos aprendido a usar el polímetro para medir continuidad, una herramienta esencial para verificar si dos puntos están conectados eléctricamente. Para facilitar las mediciones, hemos usado pinzas cocodrilo en las sondas, lo que nos permite trabajar sin necesidad de sujetar los cables con las manos.
