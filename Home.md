@@ -118,6 +118,16 @@ El objetivo siempre ha sido reducir los DOF a 0, lo que indica que el croquis es
 ### Creación de sólidos más complejos
 Por último, hemos practicado cómo combinar estas herramientas para crear diseños más elaborados. Encadenando extrusiones, revoluciones y vaciados, he conseguido formar piezas completas con varios pasos. Esto me permitió trabajar de manera más eficiente y planificar mejor el diseño desde el inicio.
 
+## Día 7: Croquis en FreeCAD
+
+Hoy hemos aprendido diseño 3D en FreeCAD, partiendo de croquis 2D y aplicando operaciones básicas como extrusión, revolución y vaciado. El objetivo ha sido entender cómo usar las restricciones de boceto para crear piezas precisas y funcionales, además de practicar el diseño de modelos sencillos y combinados.
+
+### Croquis y operaciones básicas:
+- Extrusión: Para extender formas 2D y convertirlas en sólidos 3D.
+- Revolución: Para crear piezas con simetría girando un perfil 2D.
+- Vaciado: Útil para diseñar piezas huecas.
+
+También hemos aprendido a usar varias herramientas de FreeCAD para modelar piezas más complejas.
 
 ## Día 13: PCBs
 
