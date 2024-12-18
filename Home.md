@@ -29,7 +29,7 @@ Y por ultimo he utilizado las diferentes funciones que nos ofrecen los nodos par
 ### Robot Mecatrónica URJC 2
 
 
-### Dias 2, 3 y 4
+## Dias 3 y 4
 
 Durante la sesion 2 hemos seguido con el tutorial de InkScape donde hemos aprendido a usar tećnicas para dibujar mejor.
 Como por ejemplo técnicas de calcado para calcar dibujos dificiles sin saber apenas dibujar.
