@@ -185,6 +185,30 @@ He aprendido a mover y rotar componentes dentro del ensamblaje, comprendiendo la
 
 He adquirido una comprensión sólida de cómo crear y manipular ensamblajes en FreeCAD, sentando las bases para desarrollar modelos más complejos y funcionales en el futuro.
 
+## Días 10, 11 y 12: Garras Mecánicas
+
+Estos días hemos explorado el diseño y funcionamiento de garras mecánicas simples, fundamentales en la robótica para manipular objetos.
+
+### Funcionamiento mecánico de garras simples:
+Hemos aprendido cómo las garras utilizan mecanismos básicos para abrir y cerrar, permitiendo la sujeción de objetos de diversas formas y tamaños.
+
+### Método de inspiración para el diseño:
+Hemos aprendido a inspirarnos en estructuras naturales, como la mano humana, para diseñar garras eficientes.
+
+### Diseño de una garra mecánica:
+- Análisis de la pinza humana:
+He estudiado cómo los dedos pulgar e índice interactúan para sujetar objetos, sirviendo de modelo para mi diseño.
+
+- Síntesis del diseño:
+He creado bocetos en 2D de las piezas que conforman la garra, como el dedo pulgar y el índice.
+He utilizado FreeCAD para desarrollar modelos 3D basados en estos bocetos, refinando el diseño para asegurar su funcionalidad.
+
+- Construcción de la garra:
+He elaborado una lista de materiales necesarios y planos detallados para fabricar las piezas de la garra.
+
+- Implementación de una garra activa:
+He explorado el uso de servomotores para automatizar el movimiento de la garra, permitiendo su apertura y cierre controlados.
+
 ## Día 13: PCBs
 
 Hoy hemos aprendido a usar el polímetro para medir continuidad, una herramienta esencial para verificar si dos puntos están conectados eléctricamente. Para facilitar las mediciones, hemos usado pinzas cocodrilo en las sondas, lo que nos permite trabajar sin necesidad de sujetar los cables con las manos.
