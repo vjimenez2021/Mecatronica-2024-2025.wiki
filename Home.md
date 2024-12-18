@@ -129,6 +129,26 @@ Hoy hemos aprendido diseño 3D en FreeCAD, partiendo de croquis 2D y aplicando o
 
 También hemos aprendido a usar varias herramientas de FreeCAD para modelar piezas más complejas.
 
+## Día 8: Planos en FreeCAD
+
+Hoy hemos aprendido a crear planos técnicos en FreeCAD, un paso fundamental para documentar diseños y preparar modelos para fabricación. Esta sesión se centró en cómo generar planos a partir de modelos 3D y cómo trabajar con herramientas específicas para organizarlos.
+
+
+
+### Creación de planos técnicos:
+Hemos aprendido cómo convertir modelos 3D en vistas técnicas, como proyecciones ortogonales, secciones y detalles, para documentar el diseño.
+También a añadir cotas y anotaciones que permiten entender las dimensiones y características de las piezas en el plano.
+
+### Herramientas de FreeCAD:
+Se utiliza el módulo de dibujo técnico para organizar vistas en hojas de plano.
+Hemos configurado hojas con diferentes tamaños y estilos para adaptarme a los estándares más comunes.
+
+### Estructuración de los planos:
+Aprendimos a organizar las vistas en una hoja de forma clara y funcional.
+Añadimos información relevante como escalas, títulos y referencias para que el plano sea más comprensible.
+
+He entendido cómo crear planos técnicos de calidad a partir de modelos 3D.
+
 ## Día 13: PCBs
 
 Hoy hemos aprendido a usar el polímetro para medir continuidad, una herramienta esencial para verificar si dos puntos están conectados eléctricamente. Para facilitar las mediciones, hemos usado pinzas cocodrilo en las sondas, lo que nos permite trabajar sin necesidad de sujetar los cables con las manos.
