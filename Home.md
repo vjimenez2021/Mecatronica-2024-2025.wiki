@@ -327,12 +327,18 @@ Esto sobre articulaciones y estructuras mecánicas nos ayudará a diseñar y con
 
 Ejemplo: MeArm: Brazo robótico compacto y educativo que emplea mecanismos de paralelogramo para estabilidad y precisión en movimientos.
 
+![image](https://github.com/user-attachments/assets/a21f3f29-2089-4123-ad6c-aad06187ce3a)
+
 ### Robots Móviles con Ruedas
 #### Tipos de Ruedas:
 - Rueda Estándar: Movimiento en una sola dirección.
 - Rueda Loca: Permite maniobras y giros suaves.
 - Ruedas Omnidireccionales: Facilitan movimiento en todas direcciones sin girar.
 - Ruedas Esféricas: Implementación más compleja, pero con movimiento multidireccional.
+
+##### Ruedas Onmidireccionales:
+
+![image](https://github.com/user-attachments/assets/9996123d-f75b-4b9a-ab58-211eb6afb12a)
 
 #### Configuraciones Comunes:
 - Dos Ruedas: Simple y eficiente, con una o más ruedas locas para equilibrio.
