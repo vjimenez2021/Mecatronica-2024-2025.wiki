@@ -302,7 +302,7 @@ Los robots con capacidad de locomoción pueden desplazarse dentro de su entorno.
 - Con orugas: Ideales para terrenos irregulares o difíciles.
 - Con patas: Ofrecen mayor versatilidad y son bioinspirados en animales.
 
-## Día 20: Estructuras Mecánicas
+## Días 20, 21 y 22: Estructuras Mecánicas
 
 ### Tipos de articulaciones y sus implementaciones
 - Articulaciones de Rotación: Permiten un movimiento angular entre los eslabones y son muy comunes en brazos robóticos. Se implementan con ejes que conectan los eslabones, usando componentes como tornillos, varillas roscadas o tetones. Para evitar que los ejes se desplacen, se emplean topes, como bridas, tuercas autoblocantes o pasadores.
@@ -319,5 +319,27 @@ Para optimizar las articulaciones, es crucial minimizar la fricción en los punt
 Esto sobre articulaciones y estructuras mecánicas nos ayudará a diseñar y construir robots funcionales y eficientes. Cada componente, desde un simple tornillo hasta un servo avanzado, juega un papel clave en el rendimiento del robot.
 
 
+### Pinzas Robóticas
+- Pinza Simple Pasiva: Pinza que no requiere motores, diseñada para abrirse y cerrarse mecánicamente al interactuar con objetos.
+- Pinza Simple Simétrica: Cuenta con dos dedos que se mueven de forma equilibrada, ideales para agarrar objetos con mayor estabilidad.
+- Mecanismo del Paralelogramo: Permite mantener la orientación de los efectores finales constante. Comúnmente usado en pinzas paralelas.
+- Pinza Paralela: Ofrece un agarre uniforme gracias al mecanismo del paralelogramo, ideal para manipular objetos de diferentes tamaños.
 
+Ejemplo: MeArm: Brazo robótico compacto y educativo que emplea mecanismos de paralelogramo para estabilidad y precisión en movimientos.
+
+### Robots Móviles con Ruedas
+#### Tipos de Ruedas:
+- Rueda Estándar: Movimiento en una sola dirección.
+- Rueda Loca: Permite maniobras y giros suaves.
+- Ruedas Omnidireccionales: Facilitan movimiento en todas direcciones sin girar.
+- Ruedas Esféricas: Implementación más compleja, pero con movimiento multidireccional.
+
+#### Configuraciones Comunes:
+- Dos Ruedas: Simple y eficiente, con una o más ruedas locas para equilibrio.
+- Tres Ruedas: Ofrecen mejor maniobrabilidad con dos ruedas motrices y una loca.
+- Diferencial: Dos ruedas motrices independientes que permiten giros precisos y gran versatilidad.
+
+Ejemplos:
+Printbot Beetle: Robot diferencial educativo de fácil construcción.
+Ultimate Gripper: Robot avanzado con pinza integrada para manipulación de objetos.
 
