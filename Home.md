@@ -264,13 +264,66 @@ Una vez terminado el esquema, el siguiente paso será:
 
 ![image](https://github.com/user-attachments/assets/89a6015e-4ba5-4ab8-9f86-d9353e4adf15)
 
-## Día 15: Introducción a FPGAs y Icestudio
+## Días 15, 16, 17 y 18: Introducción a FPGAs y Icestudio, Domadores de bits
 
 ### FPGAs
 Las FPGAs (Field-Programmable Gate Arrays) son dispositivos electrónicos que permiten diseñar y configurar circuitos digitales de forma programable. A diferencia de los microcontroladores, que ejecutan instrucciones en un procesador, las FPGAs permiten crear hardware personalizado directamente, adaptándolo a las necesidades específicas de un proyecto. La Alhambra II, una FPGA basada en el chip ICE40HX4K, es una placa compacta y compatible con Arduino que permite realizar proyectos de electrónica digital utilizando herramientas libres, con características como pines de entrada/salida protegidos, LEDs integrados y capacidad para conectar periféricos adicionales.
 
 ### Icestudio
 Icestudio es una herramienta gráfica de diseño digital que permite crear, sintetizar y cargar circuitos en FPGAs de forma sencilla e intuitiva. Diseñada para funcionar con placas como la Alhambra II, Icestudio utiliza bloques visuales para construir circuitos, facilitando la experiencia incluso para principiantes. Además de la interfaz gráfica, incluye una herramienta backend para realizar la síntesis del diseño. Icestudio es modular y ampliable, permitiendo instalar colecciones de bloques adicionales que incluyen puertas lógicas, registros y otros elementos esenciales para el diseño digital.
+
+#### Ejemplo de placa FPGA:
+
+![image](https://github.com/user-attachments/assets/d64d0274-fd8e-455f-99b5-50da8a95869d)
+
+### Proceso de Diseño
+1. Creación del Circuito: Se colocan y conectan componentes lógicos para definir el comportamiento del sistema.
+2. Síntesis y Simulación: Se genera un bitstream que describe el diseño en lenguaje hardware.
+3. Carga en la FPGA: El bitstream se transfiere al dispositivo, convirtiendo el diseño en un sistema funcional.
+
+### Recursos Utilizados
+- Lógica Combinacional y Secuencial: Los circuitos pueden incluir puertas lógicas, flip-flops y contadores.
+- Uso de Constantes: Los valores constantes pueden utilizarse para simplificar diseños o establecer configuraciones.
+
+### Principales Beneficios
+- Permite aprender sobre hardware digital sin necesidad de fabricar circuitos.
+- Ideal para prototipado rápido y experimentación con lógica digital.
+
+#### Reloj del Sistema
+   - Importancia del reloj como referencia temporal en sistemas digitales.
+
+#### Pulsos y Tiempo
+   - Definición y características de las señales periódicas.
+
+#### Contadores
+   - Contadores de Eventos:
+     - Contadores que registran la ocurrencia de eventos específicos.
+     - Ejemplo: Contador manual de 2 bits.
+   - Contadores Módulo M:
+     - Contadores que reinician su cuenta al alcanzar un valor predefinido.
+     - Ejemplo: Contador manual módulo 3.
+   - Contadores con Reset:
+     - Permiten reiniciar la cuenta en cualquier momento.
+     - Ejemplo: Contador módulo 6 con reset.
+   - Contadores del Sistema:
+     - Integrados en el sistema para diversas funciones.
+     - Ejemplo: Contador de 3 bits conectado a LEDs.
+
+#### LEDoscopio
+   - Uso de LEDs para visualizar señales y estados de contadores.
+   - Ejemplo: Midiendo el contador del sistema.
+
+#### Generador de Frecuencia Fija
+   - Diseño de circuitos que producen señales de frecuencia constante.
+   - Ejemplo: Señal de 3 MHz.
+
+#### Biestables T
+   - Dispositivos que cambian de estado con cada pulso de entrada, utilizados para dividir frecuencias.
+   - Ejemplo: Funcionamiento del biestable T en el sistema.
+
+#### Generación de Tonos Audibles
+   - Creación de señales en el rango de frecuencias audibles.
+   - Ejemplo: Señal de 440 Hz (nota LA).
 
 ## Día 19: Robots
 
