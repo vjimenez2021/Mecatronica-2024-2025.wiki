@@ -349,3 +349,47 @@ Ejemplos:
 Printbot Beetle: Robot diferencial educativo de fácil construcción.
 Ultimate Gripper: Robot avanzado con pinza integrada para manipulación de objetos.
 
+## Día 23
+
+Los sensores binarios son dispositivos que detectan dos estados posibles, generalmente representados como encendido/apagado o verdadero/falso. Son esenciales en robótica para tareas como detección de límites, presencia de objetos o activación de eventos.
+
+### Ejemplos de Sensores Binarios
+
+- Pulsadores: Botones que, al ser presionados, cambian su estado de abierto a cerrado, generando una señal eléctrica.
+
+- Interruptores: Dispositivos que permiten o interrumpen el flujo de corriente en un circuito, utilizados para controlar el encendido o apagado de componentes.
+
+- Finales de Carrera: Sensores mecánicos que detectan la posición límite de un componente móvil, deteniendo su movimiento para evitar daños.
+
+- Sensores de Choque: Detectan impactos o vibraciones, útiles para identificar colisiones o movimientos bruscos.
+
+- Sensores de Inclinación: Detectan cambios en la orientación o inclinación, utilizados para mantener el equilibrio o detectar caídas.
+
+- Sensores Magnéticos: Detectan la presencia de campos magnéticos, empleados en aplicaciones como la detección de puertas abiertas o cerradas.
+
+- Sensores de Infrarrojos (IR): Detectan la presencia de objetos mediante la emisión y recepción de luz infrarroja, comúnmente usados en sistemas de evitación de obstáculos.
+
+### Etapas de Procesamiento de Señales de Sensores Binarios
+
+1. Etapa Física: Interacción directa del sensor con el entorno físico, donde se produce la detección inicial del fenómeno.
+
+2. Procesamiento Externo: Incluye componentes como resistencias de pull-up o pull-down que estabilizan la señal antes de su lectura por el sistema.
+
+3. Sincronización: Alineación de la señal del sensor con el reloj del sistema para asegurar lecturas coherentes y evitar problemas de metaestabilidad.
+
+4. Normalización: Ajuste de la señal para que coincida con la lógica del sistema, asegurando que los niveles altos y bajos sean interpretados correctamente.
+
+5. Antirrebotes: Implementación de técnicas para eliminar fluctuaciones rápidas e indeseadas en la señal, garantizando una detección precisa de cambios de estado.
+
+### Generación de Eventos
+
+La correcta gestión de las señales de los sensores binarios permite la generación de eventos en el sistema robótico, desencadenando acciones específicas en respuesta a cambios en el entorno.
+
+### Prácticas Recomendadas
+
+- Uso de Resistencias de Pull-up/Pull-down: Estabilizan la señal del sensor, evitando estados flotantes que puedan causar lecturas erróneas.
+
+- Implementación de Circuitos Antirrebotes: Aseguran que las señales de los pulsadores y otros sensores mecánicos sean limpias y fiables.
+
+- Sincronización Adecuada: Garantiza que las señales se registren en el momento correcto, evitando errores en la interpretación de los datos.
+
